@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Savings Card</title>
+    <style>
+        *,*::after,*::before{
+            padding:0;
+            margin:0;
+            box-sizing:border-box;
+        }
+        /* 1. Import Font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;600;700&display=swap');
+        
+        /* 2. Global Styling */
+       
+        /* 3. Card Container Styling */
+        html {
+            scrollbar-color: #555 #1a1a1a;  /* thumb color | track color */
+            scrollbar-width: thin;          /* can be auto | thin | none */
+            }
+        .card_flex{
+           display: flex;
+         /*    height: 100vh;*/
+            overflow-y: auto;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;       
+            border-radius: 10px;
+            }
+          .card_section{
+           position:sticky;
+           top:0;
+           display:flex;
+           align-items:center;
+          /*   height:100dvh; */
+           background:yellow;
+        }
+            .card_center{
+            /*background: #674949;*/
+            height: 27rem;
+            width: 40rem;
+            /* justify-content: center; */
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            overflow-y: scroll;
+         
+            scrollbar-width: none; 
+           
+            -ms-overflow-style: none;
+        }
+
+        /* Hide scrollbar in Chrome, Edge, Safari, Opera */
+            .card_center::-webkit-scrollbar {
+            width: 0;
+            height: 0;
+            }
+                .card-container {
+            /* Appearance */
+            background-color: #0d0d0d; /* Deep black color */
+            color: white;
+            border-radius: 1rem; /* Rounded corners */
+       
+            
+            /* Sizing & Responsiveness */
+            width: 100%;
+            max-width: 450px; /* Maximum width for larger screens */
+            padding: 2rem;
+            
+            /* Layout */
+            display: flex;
+            flex-direction: column;
+            transition: all 0.5s ease;
+        }
+
+        /* Adjust padding for larger screens */
+        @media (min-width: 640px) {
+            .card-container {
+                padding: 3rem;
+            }
+        }
+
+        /* 4. Number Styling (01) */
+        .card-number {
+            font-size: 4rem; /* Default large size */
+            font-weight: 300; /* Light weight */
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        /* Increase size on larger screens for impact */
+        @media (min-width: 640px) {
+            .card-number {
+                font-size: 5.5rem;
+            }
+        }
+
+        /* 5. Heading Styling (Smart Savings) */
+        .card-heading {
+            font-size: 2.25rem; /* Equivalent to text-4xl */
+            font-weight: 600; /* Semi-bold */
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+        
+        /* Adjust heading size for larger screens */
+        @media (min-width: 640px) {
+            .card-heading {
+                font-size: 3rem; /* Equivalent to text-5xl */
+            }
+        }
+
+        /* 6. Description Text Styling */
+        .card-description {
+            color: #d1d5db; /* Light gray for subtle contrast */
+            font-size: 1.125rem; /* Equivalent to text-lg */
+            font-weight: 400; /* Normal weight */
+            line-height: 1.6;
+        }
+        
+        /* Adjust description size for larger screens */
+        @media (min-width: 640px) {
+            .card-description {
+                font-size: 1.25rem; /* Equivalent to text-xl */
+            }
+        }
+       
+        .content{
+            flex:50%;
+            display:flex;
+           /* background:#9b9bd1;*/
+            height:100dvh;
+            flex-direction:column;
+        }
+       
+       .card{
+         position:sticky;
+         top:0px;
+         align-self:center;
+       }
+    </style>
+</head>
+<body>
+    <div class="card_flex">
+        <div class="content">
+            <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Suscipit commodi, optio corrupti delectus rerum velit eius labore modi laborum natus non adipisci sequi minus reiciendis repudiandae eaque exercitationem doloremque deserunt!
+            </p>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa quae consequatur at, iusto repellat atque, eum laudantium pariatur harum facilis suscipit ipsam nihil est dolorem praesentium veniam aliquam quasi adipisci.
+            </p>
+            <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum impedit quaerat magnam molestias atque fuga, aspernatur consequuntur facilis aperiam dignissimos ipsam vitae deleniti amet maiores, omnis unde minus earum provident!
+                Nobis, vel distinctio soluta id error suscipit deleniti ratione sapiente voluptates consequatur ex sint, dolorem expedita itaque commodi architecto veniam aspernatur eveniet dolor totam inventore aut, a laudantium. Quam, assumenda!
+                Ipsum mollitia earum voluptatibus odio eveniet, consectetur repellendus, sequi praesentium, numquam vel assumenda. Harum necessitatibus, reiciendis aliquam soluta aut quo! Id quam iste quibusdam. Laudantium sunt reiciendis at deserunt distinctio?
+                Aliquid omnis exercitationem iusto facere minus facilis ab sapiente laboriosam. Numquam, suscipit distinctio assumenda sit, laboriosam quae tempora quis reprehenderit sapiente voluptas accusamus animi facilis aspernatur error beatae, inventore laborum.
+                Sunt maxime, impedit soluta optio animi nobis totam! Dolores rem facilis sint consectetur molestias ea magnam accusantium aliquam modi, totam nostrum ex eligendi soluta quisquam, possimus eaque molestiae quae iusto.
+                Amet ratione sint suscipit veritatis, facilis aliquam explicabo laborum odio recusandae harum quae fugit quas esse blanditiis corporis laboriosam accusantium placeat, libero incidunt! Iusto id possimus, quas accusamus minus optio?
+                Quisquam earum architecto vel perspiciatis eius deserunt veritatis, explicabo numquam facere exercitationem ipsam accusamus culpa deleniti assumenda, aliquam dolorum quibusdam? Quisquam illo et vitae iusto soluta, cum quidem molestiae dolor!
+                Dolorum optio placeat iste ratione qui debitis? Nulla cupiditate dolorum exercitationem, optio doloribus, quae odio eligendi quod ipsam commodi illo nihil natus rerum, totam temporibus laborum consectetur repudiandae quaerat. Est?
+                Aut numquam minus illo nulla, corporis tempora fugiat doloribus? Similique qui eligendi quam rem eveniet! Amet quia praesentium rem fugit sed libero, molestias recusandae, vitae in id, maiores tempora maxime.
+                Porro aut voluptates iure reprehenderit ut, praesentium magnam consequuntur ipsam rem nulla inventore necessitatibus. Reiciendis praesentium enim harum perferendis placeat autem odit architecto, quas perspiciatis. Provident facilis aliquam eaque dicta.
+            </p>
+            <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum assumenda porro libero facere corporis modi quam commodi nemo, ut maxime dolores unde nesciunt voluptatibus repellendus aliquam ratione, id exercitationem harum.
+                Iure animi, illo veritatis corrupti distinctio sunt repellat laborum eum iste! Facere repellat, dicta, quo corporis ad numquam aspernatur rerum sunt at, eveniet commodi id sit blanditiis neque sed animi?
+                Assumenda ipsum praesentium quaerat ex, ad maiores ullam ut architecto quisquam eius saepe cumque error illo reiciendis nulla similique, repudiandae molestias beatae perferendis in rerum nostrum! Eaque quae dolor cum.
+                Sit laudantium repellat quis officiis eaque! Veritatis itaque laborum aliquam repellendus cum sapiente, minus repellat error perspiciatis, nobis molestias! Culpa quasi nesciunt sint tenetur fugit amet, consequatur eos dolore nobis.
+                Magnam aliquid sequi possimus aliquam officia ut architecto repellendus voluptate! Quia delectus veniam nemo asperiores voluptate! Explicabo accusantium fugit autem ab ipsa vero sapiente, dolore error odit corporis, sit quas.
+                Repudiandae, cumque ex? Maiores saepe, commodi delectus maxime velit officiis quod aliquid quo rem itaque unde a, error nisi. Voluptatum nostrum sequi ratione quae, eligendi illum pariatur aperiam magnam doloremque?
+                Laborum, aspernatur iure, inventore repellat fugiat repudiandae harum, doloremque eligendi quaerat quis explicabo architecto provident temporibus enim labore blanditiis id a debitis officia. Maxime sequi non ipsam ut. Veniam, atque.
+                Praesentium voluptatem, vitae maxime veritatis perferendis autem quis odit perspiciatis deleniti doloribus beatae quod magni fuga debitis iste obcaecati dolores similique sit in quae cum, ea natus consectetur. Deserunt, eaque.
+                Labore quam, veniam atque temporibus quis possimus iusto aliquid voluptatibus, vitae, iure expedita sint. Aliquam voluptatem fugiat, labore molestiae tempore officia. Vel provident commodi laboriosam neque repellat ducimus eveniet doloribus?
+                Maxime, esse ex assumenda officia error excepturi veritatis voluptas porro, ea repellendus, molestiae laboriosam saepe facere? Quasi vitae, in id nihil delectus laborum inventore quo sit? Iusto pariatur cum repudiandae!
+                Atque, voluptatum pariatur? Debitis aliquid veniam molestias, totam facere tenetur ipsum nemo earum aut numquam rem nulla blanditiis porro corporis perferendis, quidem adipisci neque dolor error! Molestiae perspiciatis voluptas eius?
+                Odio asperiores quae beatae neque at reiciendis nostrum dolorum dignissimos, non, dolores velit provident. Perspiciatis sunt repellat quos nostrum harum commodi labore officia, est esse illo eligendi culpa delectus. Excepturi.
+                Excepturi sed incidunt ab illum fugiat placeat ullam voluptatem harum, pariatur, eaque eligendi tempora ea, sunt similique id temporibus nam. Distinctio necessitatibus nobis eius autem esse dolores odit nulla temporibus.
+                Odit quae suscipit aliquam maiores sit eius debitis ab repudiandae eaque doloribus blanditiis error enim nobis, reiciendis molestiae nisi dolores libero similique, magnam molestias cupiditate ipsam ratione nulla ad! Voluptate.
+                Nisi voluptate, nesciunt quis quidem, eveniet obcaecati illum quasi ab laborum voluptatum ut rerum reiciendis modi cum, id corporis minus mollitia! Quis est id alias! Quibusdam dolores neque deleniti perspiciatis!
+                Dolorem culpa beatae, accusamus numquam incidunt natus, magni cum porro aliquid necessitatibus atque hic. Eos placeat molestiae autem suscipit fuga excepturi a obcaecati? Itaque libero voluptatibus dolore nihil in ut.
+                Omnis perspiciatis atque soluta quasi minus, pariatur odit cupiditate ad illo consectetur magni incidunt laborum iure deleniti in accusantium reiciendis maxime aut saepe eos animi facilis alias voluptas nesciunt. Repudiandae!
+                Nostrum corporis laborum, possimus repudiandae quisquam ad, excepturi blanditiis perspiciatis impedit amet, illum vero. Molestiae recusandae ducimus odit cumque natus obcaecati, dolore quia esse quod neque nam dolorum nihil modi!
+                Distinctio, voluptates dolor ratione minus, tempora libero excepturi, quos reiciendis blanditiis expedita eius modi! Deserunt obcaecati facere laboriosam culpa velit eaque recusandae maiores vitae. Modi nemo consequuntur omnis perspiciatis delectus.
+                Modi, aperiam quasi recusandae odit, non voluptate deserunt iure repellendus, explicabo a minima debitis amet exercitationem labore nobis perferendis maiores dolores quas corrupti fugit! Ipsum voluptatum rerum et itaque blanditiis.
+            </p>
+        </div>
+    
+        <div class="card_section">
+    
+            <div class="card_center">
+                <div class="card">
+                    <div class="card-container">
+                        
+                        <div class="card-number">
+                            01
+                        </div>
+                        
+                        <h2 class="card-heading">
+                            Smart Savings
+                        </h2>
+
+                        <p class="card-description">
+                            This is the space to introduce the Services section. Briefly describe the types of services offered and highlight any special benefits or features.
+                        </p>
+
+                    </div>   
+                </div>
+                <div class="card">
+                    <div class="card-container" style="background:red;">
+                        
+                        <div class="card-number">
+                            02
+                        </div>
+
+                        <h2 class="card-heading">
+                            Smart Savings
+                        </h2>
+
+                        <p class="card-description">
+                            This is the space to introduce the Services section. Briefly describe the types of services offered and highlight any special benefits or features.
+                        </p>
+
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-container" style="background:green;">
+                        
+                        <div class="card-number">
+                            03
+                        </div>
+
+                        <h2 class="card-heading">
+                            Smart Savings
+                        </h2>
+
+                        <p class="card-description">
+                            This is the space to introduce the Services section. Briefly describe the types of services offered and highlight any special benefits or features.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+    </div>
+<script>
+ const cardFlex = document.querySelector(".card_flex"); // scroll container
+const cardCenter = document.querySelector(".card_center"); // div to scroll
+
+cardFlex.addEventListener('scroll', function() {
+    // div ka scrollTop
+    const scrollTop = cardFlex.scrollTop;
+    console.log("scrollTop==>",scrollTop)
+    // card_center scroll ko set karo
+    const maxScroll = cardCenter.scrollHeight - cardCenter.clientHeight;
+    const flexScrollMax = cardFlex.scrollHeight - cardFlex.clientHeight;
+    console.log("scrollHeight==>",cardCenter.scrollHeight,
+    "cardCenter.clientHeight==>",cardCenter.clientHeight)
+    // progress calculate karo
+    const progress = scrollTop / flexScrollMax;
+
+    // cardCenter ko scroll karo
+    cardCenter.scrollTop = progress * maxScroll;
+});
+
+</script>
+
+</body>
+</html>
